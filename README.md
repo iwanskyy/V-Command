@@ -1,10 +1,20 @@
 # V/COMMAND
 
+<img src="docs/portfolio-cover.jpg" alt="V/COMMAND — mission planning and approval, shown in the actual dashboard" width="100%">
+
 **Mission control for AI coding agents.** Say the goal once, see the plan and its cost range, tune who does what, approve — then it runs, and *done* means the checks passed.
 
 > Free, MIT, local-first. Works with Claude Code, Codex CLI, OpenCode, local models and any CLI that takes a prompt — on **your** keys. No account, no hosted service, no telemetry.
 
-![Mission tab: one sentence became a brief, questions, a plan, sliders for who does how much, and a cost range before anything runs](docs/dashboard-mission.png)
+## From a goal to verified work
+
+1. **Plan** — turn a plain-language goal into a brief, steps and a cost range informed by recorded runs.
+2. **Control** — choose which agents do the work, set a hard budget and approve the mission.
+3. **Verify** — run independent checks, pass evidence and context to another agent if a step fails, and retain the result.
+
+[See the full Mission dashboard](docs/dashboard-mission.png) · [See the workspace](docs/workspace.png) · [Read the evidence contract](docs/ARCHITECTURE.md)
+
+## Quick start
 
 ```bash
 pipx install git+https://github.com/davidi0x/V-COMMAND   # Python 3.10+; not on PyPI yet
